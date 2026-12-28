@@ -32,14 +32,14 @@ sourceSets {
 dependencies {
 	implementation(rootProject)
 	implementation(libs.bundles.common)
-	implementation(platform("org.lwjgl:lwjgl-bom:3.3.6"))
+	implementation(platform("org.lwjgl:lwjgl-bom:3.4.3"))
 	implementation("org.lwjgl:lwjgl")
 	implementation("org.lwjgl:lwjgl-egl")
 	implementation("org.lwjgl:lwjgl-glfw")
 	implementation("org.lwjgl:lwjgl-jemalloc")
 	implementation("org.lwjgl:lwjgl-openal")
 	implementation("org.lwjgl:lwjgl-opengles")
-	implementation("org.java-websocket:Java-WebSocket:1.6.0")
+	implementation("org.java-websocket:Java-WebSocket:1.6.1")
 	implementation("dev.onvoid.webrtc:webrtc-java:0.10.0")
 	implementation(libs.bundles.mc1194)
 	implementation(
